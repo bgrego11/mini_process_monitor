@@ -1,0 +1,8 @@
+[package]
+name = "mini_process_monitor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sysinfo = "0.30"
+clap = { version = "4.4", features = ["derive"] }
